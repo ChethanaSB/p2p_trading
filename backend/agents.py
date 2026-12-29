@@ -5,7 +5,7 @@ Uses AutoGen 0.4 (autogen-agentchat) with AssistantAgent backed by
 Ollama's OpenAI-compatible API. Each prosumer is a real LLM-powered
 agent that negotiates energy prices via multi-turn chat.
 
-Falls back to deterministic double-auction when Ollama is unreachable.
+Falls back to deterministic double-auction when Ollama is unreachablee
 
 References:
   - AutoGen 0.4: https://microsoft.github.io/autogen/stable/
